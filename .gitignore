@@ -35,3 +35,6 @@ data/processed/*
 # Keep folder structures
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+!data/processed/powerbi/
+data/processed/powerbi/*
+!data/processed/powerbi/.gitkeep
