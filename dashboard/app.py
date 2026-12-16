@@ -4,7 +4,7 @@ from pathlib import Path
 # Page configuration
 st.set_page_config(
     page_title="Online Retail Sales Dashboard",
-    page_icon="📊",
+    page_icon="Group 3",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -18,7 +18,7 @@ if css_path.exists():
 
 
 # Main page
-st.title("📊 Online Retail Sales Dashboard")
+st.title("Online Retail Sales Dashboard")
 
 st.markdown("""
 Welcome to the **Online Retail Sales Analysis Dashboard**.
