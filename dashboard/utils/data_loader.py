@@ -32,3 +32,12 @@ def load_weekly_sales():
 
 def load_monthly_sales():
     return load_sales_data("monthly_sales_analysis.csv")
+
+
+#======= Product Performance=========
+
+def load_product_performance():
+    return load_sales_data("product_performance_summary.csv")
+
+def load_large_orders():
+    return load_sales_data("large_orders_review.csv")
